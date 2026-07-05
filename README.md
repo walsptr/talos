@@ -21,3 +21,8 @@ rotate certs
 talosctl --talosconfig talosconfig -n <CONTROLPLANE> rotate-certs --dry-run=true --talos=false --kubernetes=true
 talosctl --talosconfig talosconfig -n <CONTROLPLANE> rotate-ca --dry-run=false --talos=false --kubernetes=true
 ```
+
+get machineconfig
+```
+talosctl get machineconfig -n <NODE_IP> -o jsonpath='{.spec}' > machineconfig.yaml
+```
